@@ -1,25 +1,19 @@
-# csv_okuyucu
+# CSV Reader
 
-> Bu depo, **50_otomasyon_projesi.zip** paketinden otomatik olarak oluşturuldu.
+A small Python utility for reading CSV files.
 
-## Dosyalar
-
-| Dosya | Açıklama |
-|-------|----------|
-| `csv_okuyucu.py` | Python kaynağı |
-| `README.md` | Bu belge |
-| `LICENSE` | MIT lisansı |
-
-## Çalıştırma
+## Run
 
 ```bash
 python csv_okuyucu.py
 ```
 
-## Kaynak
+## Project files
 
-Depo: https://github.com/e19405739-oss/csv_okuyucu
+- `csv_okuyucu.py` — Python source code.
+- `README.md` — Project documentation.
+- `LICENSE` — MIT license.
 
-## Lisans
+## License
 
-Bu proje [MIT](LICENSE) lisansı ile dağıtılmaktadır.
+MIT. See [LICENSE](LICENSE).
