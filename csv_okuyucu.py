@@ -20,7 +20,7 @@ def read_csv_file(file_path, max_rows=MAX_ROWS):
         sample = source.read(4096)
         source.seek(0)
         try:
-            dialect = csv.Sniffer().sniff(sample, delimiters=",;\\t|")
+            dialect = csv.Sniffer().sniff(sample, delimiters=",;\t|")
         except csv.Error:
             dialect = csv.excel
         reader = csv.reader(source, dialect)
